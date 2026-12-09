@@ -1,0 +1,6 @@
+# Oracle scripts: show them as PL/SQL in GitHub's language bar
+*.sql linguist-language=PLSQL
+
+# written by generator/make_wallet_data.py
+sql/03_wallet_events.sql linguist-generated=true
+data/*.csv linguist-generated=true

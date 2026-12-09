@@ -1,0 +1,19 @@
+merchant_ref,trade_name,mcc_group,cashback_pct
+MR0001,Yasil Sebet Market,GROCERY,1.0
+MR0002,Kend Bazari Online,GROCERY,0.0
+MR0003,Gunluk Erzaq 24,GROCERY,0.0
+MR0004,Duz Yol Taxi,RIDE_HAILING,3.0
+MR0005,Sheher Ride,RIDE_HAILING,0.0
+MR0006,Benzin Plus,FUEL,0.5
+MR0007,Yanacaq Noqtesi,FUEL,0.0
+MR0008,Tez Catdir,FOOD_DELIVERY,4.0
+MR0009,Lezzet Qutusu,FOOD_DELIVERY,0.0
+MR0010,Saglam Aptek,PHARMACY,0.0
+MR0011,Dermanlar Evi,PHARMACY,0.0
+MR0012,Kino Gecesi,ENTERTAINMENT,5.0
+MR0013,Oyun Zonasi,ENTERTAINMENT,0.0
+MR0014,Mobil Danisiq,TELECOM,2.0
+MR0015,Ev Interneti Net,TELECOM,0.0
+MR0016,Isiq Odenisi,UTILITIES,0.0
+MR0017,Su Kanal Xidmeti,UTILITIES,0.0
+MR0018,Qaz Hesabi,UTILITIES,0.0
