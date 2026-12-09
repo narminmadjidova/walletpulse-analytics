@@ -105,3 +105,10 @@ Behaviour that is built into the generator on purpose: four personas (commuter, 
 ## Limitations
 
 All people, merchants and amounts are made up. The segment and dormancy thresholds are business-rule examples, not a validated churn or credit model.
+
+
+## Interactive Excel dashboard
+
+[Download WalletPulse Dashboard (.xlsx)](excel/WalletPulse_Dashboard.xlsx)
+
+The Excel workbook uses the existing synthetic wallet events and member city data. Select a city from the dropdown to update spending, settled payments, average ticket, cash top-up share and the monthly trend. A separate city comparison shows cash dependency across all eight cities. The `Monthly source` worksheet contains the 72 month-city aggregates. Spending and active-wallet counts reconcile with the Oracle sample output.
